@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PLP · Pintores La Plata | Soluciones Integrales para el Hogar y Comercio</title>
+  <meta name="description" content="Pintura residencial, locales comerciales, herrería, electricidad, plomería y mantenimiento integral en Gran La Plata. Presupuestos sin cargo y trabajos garantizados." />
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F2342',
+              800: '#16315C',
+              700: '#1E427A',
+            },
+            amberbrand: {
+              500: '#F59E0B',
+              600: '#D97706',
+              100: '#FEF3C7',
+            },
+            slatebrand: {
+              900: '#1E293B',
+              600: '#475569',
+              50: '#F8FAFC',
+            },
+            whatsapp: {
+              500: '#16A34A',
+              600: '#15803D',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Estilos personalizados mínimos para el comparador Antes/Después y animaciones sutiles */
+    .ba-container {
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+      touch-action: pan-y;
+    }
+    .ba-after {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      clip-path: inset(0 0 0 50%);
+    }
+    .ba-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: #F59E0B;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+    .ba-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 9999px;
+      background: #0F2342;
+      border: 3px solid #F59E0B;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px -5px rgba(15, 35, 66, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-slatebrand-50 text-slatebrand-900 antialiased selection:bg-amberbrand-500 selection:text-navy-900">
+
+  <!-- BARRA SUPERIOR DE CONTACTO DIRECTO (ACCESO INMEDIATO EN DESKTOP Y MÓVIL) -->
+  <div class="bg-navy-900 text-white border-b border-white/10 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 text-slate-200">
+        <span class="inline-block w-2 h-2 rounded-full bg-amberbrand-500 animate-pulse"></span>
+        <span class="font-medium">Gran La Plata · Presupuestos Sin Cargo · Atención Directa</span>
+      </div>
+      
+      <!-- Enlaces directos siempre visibles en la barra superior -->
+      <div class="flex items-center gap-3 sm:gap-5">
+        <a href="https://wa.me/5492215614821?text=Hola%20PLP%20Pintores%20La%20Plata,%20quisiera%20consultar%20por%20un%20presupuesto." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-white hover:text-amberbrand-500 font-semibold transition-colors" aria-label="WhatsApp PLP">
+          <svg class="w-4 h-4 text-whatsapp-500 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>221 561-4821</span>
+        </a>
+        <span class="text-white/20 hidden sm:inline">|</span>
+        <a href="https://www.instagram.com/pint.oreslp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-amberbrand-500 transition-colors" aria-label="Instagram @pint.oreslp">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span class="hidden sm:inline">@pint.oreslp</span>
+        </a>
+        <a href="https://www.facebook.com/share/18PAK76Spy/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-amberbrand-500 transition-colors" aria-label="Facebook Pintores LP Dispuestos">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+          <span class="hidden md:inline">Facebook</span>
+        </a>
+        <a href="mailto:pintoreslp2016@gmail.com" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-amberbrand-500 transition-colors" aria-label="Correo electrónico PLP">
+          <svg class="w-4 h-4 fill-none stroke-current" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span class="hidden lg:inline">pintoreslp2016@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVEGACIÓN PRINCIPAL FIJA (STICKY HEADER) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Identidad Visual / Logo SVG Custom PLP -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-xl bg-navy-900 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+          <!-- Isotipo casa + rodillo + rayo en Ámbar y Blanco -->
+          <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 16L18 5L31 16" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9 14V29H27V14" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="13" y="13" width="10" height="4.5" rx="1.5" fill="#F59E0B"/>
+            <path d="M23 15.25H25V19.5L18 22V26" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-navy-900">PLP</span>
+            <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-amberbrand-100 text-navy-900">Pintores La Plata</span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-slatebrand-600 font-medium leading-tight">Soluciones Integrales para el Hogar y Comercio</p>
+        </div>
+      </a>
+
+      <!-- Enlaces de Navegación Desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slatebrand-900">
+        <a href="#servicios" class="hover:text-amberbrand-600 transition-colors">Servicios</a>
+        <a href="#calidad" class="hover:text-amberbrand-600 transition-colors">Antes y Después</a>
+        <a href="#nosotros" class="hover:text-amberbrand-600 transition-colors">Por Qué Elegirnos</a>
+        <a href="#cotizador" class="hover:text-amberbrand-600 transition-colors">Cotizador</a>
+      </nav>
+
+      <!-- Acciones Directas Desktop & Móvil -->
+      <div class="flex items-center gap-2.5">
+        <a href="#cotizador" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-amberbrand-500 hover:bg-amberbrand-600 text-navy-900 font-bold text-sm shadow-sm transition-all">
+          Presupuesto Sin Cargo
+        </a>
+        
+        <!-- Botón menú móvil -->
+        <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 focus:outline-none" aria-label="Abrir menú">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-3 shadow-lg">
+      <a href="#servicios" class="block py-2 px-3 rounded-lg font-semibold text-navy-900 hover:bg-slate-50">Servicios Integrales</a>
+      <a href="#calidad" class="block py-2 px-3 rounded-lg font-semibold text-navy-900 hover:bg-slate-50">Antes y Después</a>
+      <a href="#nosotros" class="block py-2 px-3 rounded-lg font-semibold text-navy-900 hover:bg-slate-50">Por Qué Elegirnos</a>
+      <a href="#cotizador" class="block py-2 px-3 rounded-lg font-semibold text-navy-900 hover:bg-slate-50">Cotizador Online</a>
+      
+      <div class="pt-3 border-t border-slate-200 grid grid-cols-2 gap-2">
+        <a href="https://wa.me/5492215614821?text=Hola%20PLP%20Pintores%20La%20Plata,%20quisiera%20pedir%20un%20presupuesto." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-whatsapp-500 text-white font-bold text-sm">
+          <span>WhatsApp</span>
+        </a>
+        <a href="https://www.instagram.com/pint.oreslp" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-navy-900 text-white font-bold text-sm">
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.facebook.com/share/18PAK76Spy/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-100 text-navy-900 font-bold text-sm">
+          <span>Facebook</span>
+        </a>
+        <a href="mailto:pintoreslp2016@gmail.com" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-100 text-navy-900 font-bold text-sm">
+          <span>Email</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="inicio" class="relative overflow-hidden bg-white pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200/70">
+    <!-- Detalle geométrico sutil de fondo -->
+    <div class="absolute inset-y-0 right-0 w-1/3 bg-slatebrand-50 hidden lg:block pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Columna Texto -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-900/5 border border-navy-900/10 text-navy-900 text-xs sm:text-sm font-bold">
+            <span class="w-2 h-2 rounded-full bg-amberbrand-500"></span>
+            <span>Gran La Plata · Atención Directa Padre e Hijo · 10 Años de Experiencia</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] text-navy-900 tracking-tight leading-[1.12]">
+            Pintura y Soluciones Integrales para tu <span class="text-amberbrand-600">Hogar y Comercio</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slatebrand-600 max-w-2xl leading-relaxed">
+            Trabajos prolijos, garantizados y con terminaciones de primera calidad. Realizamos presupuestos sin cargo y asesoramiento exacto en materiales en <strong class="text-navy-900 font-semibold">La Plata, Berisso, Ensenada y alrededores</strong>.
+          </p>
+
+          <!-- Botones Principales de Conversión -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <a href="https://wa.me/5492215614821?text=Hola%20PLP%20Pintores%20La%20Plata,%20me%20gustar%C3%ADa%20solicitar%20un%20presupuesto%20sin%20cargo." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-bold text-base shadow-lg shadow-whatsapp-500/20 transition-all">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Pedir Presupuesto por WhatsApp</span>
+            </a>
+
+            <a href="#cotizador" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-base shadow-md transition-all">
+              <span>Armar Cotización Rápida</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+          </div>
+
+          <!-- Accesos Directos a Redes bajo el Hero -->
+          <div class="pt-4 flex flex-wrap items-center gap-4 text-sm text-slatebrand-600">
+            <span class="font-semibold text-navy-900">Nuestros canales directos:</span>
+            <a href="https://www.instagram.com/pint.oreslp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-amberbrand-100 text-navy-900 font-semibold transition-colors">
+              <svg class="w-4 h-4 text-amberbrand-600 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/share/18PAK76Spy/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-amberbrand-100 text-navy-900 font-semibold transition-colors">
+              <svg class="w-4 h-4 text-navy-900 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a href="mailto:pintoreslp2016@gmail.com" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-amberbrand-100 text-navy-900 font-semibold transition-colors">
+              <svg class="w-4 h-4 text-navy-900 fill-none stroke-current" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>Correo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna Imagen Arquitectónica + Insignias de Confianza -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-navy-900 aspect-[4/3]">
+            <img 
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" 
+              alt="Ambiente residencial luminoso recién pintado con terminaciones prolijas" 
+              class="w-full h-full object-cover"
+              onerror="this.src='https://placehold.co/800x600/0F2342/FFFFFF?text=PLP+Pintores+La+Plata'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-900/75 via-transparent to-transparent"></div>
+            
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <p class="text-xs uppercase tracking-wider font-bold text-amberbrand-500">Tu hogar, nuestro trabajo</p>
+              <p class="font-display font-bold text-lg">Terminaciones limpias, seguras y duraderas</p>
+            </div>
+          </div>
+
+          <!-- Tarjetas Flotantes de Garantía -->
+          <div class="grid grid-cols-3 gap-2.5 sm:gap-3 mt-4">
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-center">
+              <p class="font-display font-extrabold text-lg sm:text-xl text-navy-900">10 Años</p>
+              <p class="text-xs text-slatebrand-600 font-medium">De experiencia</p>
+            </div>
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-center">
+              <p class="font-display font-extrabold text-lg sm:text-xl text-amberbrand-600">Sin Cargo</p>
+              <p class="text-xs text-slatebrand-600 font-medium">Presupuestos</p>
+            </div>
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-center">
+              <p class="font-display font-extrabold text-lg sm:text-xl text-navy-900">100%</p>
+              <p class="text-xs text-slatebrand-600 font-medium">Garantizado</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE SERVICIOS INTEGRALES CON FILTRO INTERACTIVO -->
+  <section id="servicios" class="py-16 sm:py-24 bg-slatebrand-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-amberbrand-600">Soluciones Integrales</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-1">
+            Todo lo que tu propiedad necesita en un solo equipo
+          </h2>
+          <p class="text-slatebrand-600 mt-2.5 text-sm sm:text-base">
+            Desde la reparación profunda de paredes hasta la puesta a punto completa de locales comerciales y mantenimiento del hogar.
+          </p>
+        </div>
+
+        <!-- Filtros por Categoría -->
+        <div class="inline-flex flex-wrap gap-2 bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm self-start">
+          <button type="button" data-filter="todos" class="filter-btn active px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white transition-all">Todos</button>
+          <button type="button" data-filter="hogar" class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slatebrand-600 hover:text-navy-900 transition-all">Hogar</button>
+          <button type="button" data-filter="comercio" class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slatebrand-600 hover:text-navy-900 transition-all">Comercios</button>
+          <button type="button" data-filter="mantenimiento" class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slatebrand-600 hover:text-navy-900 transition-all">Mantenimiento</button>
+        </div>
+      </div>
+
+      <!-- Grilla de Servicios -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8" id="services-grid">
+        
+        <!-- Servicio 1: Pintura Residencial -->
+        <article data-category="hogar" class="service-card bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-500 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-amberbrand-100 text-navy-900">Hogar &amp; Departamentos</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Pintura Interior, Exterior y Reparación de Paredes</h3>
+            <p class="text-slatebrand-600 text-sm leading-relaxed mb-5">
+              Aplicación profesional de látex, impermeabilización de frentes y terrazas, enduido completo, lijado mecánico, yeso, durlock y solución definitiva de grietas y humedad.
+            </p>
+            <ul class="space-y-2 text-sm text-slatebrand-900 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Protección total de pisos, muebles y aberturas</li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Sellado y reparación de fisuras estructurales</li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Cálculo exacto de materiales para evitar gastos extra</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5492215614821?text=Hola%20PLP,%20quiero%20consultar%20por%20Pintura%20Interior/Exterior%20y%20Reparaci%C3%B3n%20de%20Paredes." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-navy-900 hover:text-amberbrand-600 transition-colors">
+            <span>Solicitar presupuesto para este servicio</span>
+            <span>→</span>
+          </a>
+        </article>
+
+        <!-- Servicio 2: Herrería, Rejas y Aberturas -->
+        <article data-category="hogar mantenimiento" class="service-card bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-500 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-navy-900">Metal &amp; Madera</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Herrería, Rejas, Portones y Aberturas</h3>
+            <p class="text-slatebrand-600 text-sm leading-relaxed mb-5">
+              Tratamiento antióxido y pintura sintética aplicada a compresor/soplete o pincel de precisión en rejas perimetrales, portones, balcones, persianas metálicas y carpintería de madera.
+            </p>
+            <ul class="space-y-2 text-sm text-slatebrand-900 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Remoción de óxido y base convertidora</li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Acabado uniforme en rejas y persianas comerciales</li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Barnizado y esmaltado de puertas y ventanas</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5492215614821?text=Hola%20PLP,%20quiero%20consultar%20por%20pintura%20de%20Rejas,%20Herrer%C3%ADa%20o%20Aberturas." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-navy-900 hover:text-amberbrand-600 transition-colors">
+            <span>Solicitar presupuesto para este servicio</span>
+            <span>→</span>
+          </a>
+        </article>
+
+        <!-- Servicio 3: Puesta a Punto de Locales Comerciales -->
+        <article data-category="comercio" class="service-card bg-white rounded-2xl p-6 sm:p-8 border-2 border-amberbrand-500/60 shadow-sm hover:shadow-md transition-all flex flex-col justify-between relative">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5">
+              <div class="w-12 h-12 rounded-xl bg-amberbrand-500 text-navy-900 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-navy-900 text-amberbrand-500">Combos Apertura</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Puesta a Punto de Locales Comerciales</h3>
+            <p class="text-slatebrand-600 text-sm leading-relaxed mb-5">
+              Dejamos tu local, oficina o consultorio listo para abrir y levantar persiana. Desde el alquiler hasta la inauguración, con rapidez, limpieza y factura.
+            </p>
+            <ul class="space-y-2 text-sm text-slatebrand-900 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Pintura comercial, durlock, iluminación LED y adecuación</li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> <strong>Cartelería y gráfica comercial</strong> junto a <em>Punto Graf La Plata</em></li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> Plazos de entrega rápidos para no perder días de alquiler</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5492215614821?text=Hola%20PLP,%20quiero%20consultar%20por%20Puesta%20a%20Punto%20de%20Local%20Comercial." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-navy-900 hover:text-amberbrand-600 transition-colors">
+            <span>Consultar combos para comercios</span>
+            <span>→</span>
+          </a>
+        </article>
+
+        <!-- Servicio 4: Electricidad, Plomería y Parquización -->
+        <article data-category="hogar mantenimiento" class="service-card bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-amberbrand-500 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-navy-900">Mantenimiento Integral</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Electricidad, Plomería y Parquización</h3>
+            <p class="text-slatebrand-600 text-sm leading-relaxed mb-5">
+              Resolvemos los arreglos complementarios de tu casa o comercio sin que tengas que coordinar múltiples gremios por separado.
+            </p>
+            <ul class="space-y-2 text-sm text-slatebrand-900 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> <strong>Electricidad:</strong> tableros, cableado, tomas e iluminación LED</li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> <strong>Plomería:</strong> reparación de pérdidas, sanitarios y griferías</li>
+              <li class="flex items-center gap-2"><span class="text-amberbrand-600 font-bold">✓</span> <strong>Parquización:</strong> corte de pasto, poda y mantenimiento exterior</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/5492215614821?text=Hola%20PLP,%20necesito%20consultar%20por%20Electricidad,%20Plomer%C3%ADa%20o%20Parquizaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-navy-900 hover:text-amberbrand-600 transition-colors">
+            <span>Solicitar visita técnica</span>
+            <span>→</span>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CALIDAD Y COMPARADOR INTERACTIVO ANTES / DESPUÉS -->
+  <section id="calidad" class="py-16 sm:py-24 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberbrand-600">El Método PLP</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-1">
+          El secreto de una pintura duradera está en la preparación
+        </h2>
+        <p class="text-slatebrand-600 mt-3 text-sm sm:text-base">
+          Deslizá el control sobre la imagen para comparar el estado previo de una superficie desgastada frente a nuestro estándar de entrega.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Comparador Interactivo -->
+        <div class="lg:col-span-7">
+          <div id="ba-slider" class="ba-container rounded-2xl shadow-xl border border-slate-200 aspect-[16/10] bg-slate-900 cursor-ew-resize">
+            <!-- Imagen ANTES (Fondo completo: pared descascarada / textura rústica) -->
+            <img 
+              src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" 
+              alt="Superficie antes de la preparación y pintura" 
+              class="w-full h-full object-cover filter contrast-125 brightness-75 sepia-[.25]"
+              onerror="this.src='https://placehold.co/900x560/334155/FFFFFF?text=ANTES:+Superficie+a+reparar'"
+            />
+            <span class="absolute top-4 left-4 z-10 px-3 py-1 rounded-lg bg-navy-900/90 text-white text-xs font-bold tracking-wider uppercase">
+              Antes · Preparación
+            </span>
+
+            <!-- Imagen DESPUÉS (Recortada dinámicamente) -->
+            <div id="ba-after-layer" class="ba-after">
+              <img 
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" 
+                alt="Ambiente terminado por Pintores La Plata" 
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/900x560/0F2342/F59E0B?text=DESPUES:+Terminacion+PLP'"
+              />
+              <span class="absolute top-4 right-4 z-10 px-3 py-1 rounded-lg bg-amberbrand-500 text-navy-900 text-xs font-extrabold tracking-wider uppercase shadow">
+                Después · Acabado PLP
+              </span>
+            </div>
+
+            <!-- Línea y perilla divisoria -->
+            <div id="ba-handle" class="ba-handle">
+              <div class="ba-knob" aria-hidden="true">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3m8-6l4 3-4 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <p class="text-center text-xs text-slatebrand-600 mt-3">
+            Arrastrá hacia izquierda o derecha para ver la transformación · Seguí más obras reales en <a href="https://www.instagram.com/pint.oreslp" target="_blank" rel="noopener noreferrer" class="font-bold text-navy-900 underline hover:text-amberbrand-600">@pint.oreslp</a>
+          </p>
+        </div>
+
+        <!-- Los 3 Pasos del Proceso PLP -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="p-5 rounded-2xl bg-slatebrand-50 border border-slate-200/80 flex gap-4">
+            <div class="w-10 h-10 rounded-xl bg-navy-900 text-amberbrand-500 font-display font-extrabold flex items-center justify-center shrink-0">1</div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-navy-900">Protección Total del Espacio</h3>
+              <p class="text-sm text-slatebrand-600 mt-1">Cubrimos pisos, zócalos, marcos, llaves de luz y mobiliario con papel, cartón corrugado y cinta de enmascarar profesional antes de abrir una lata.</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slatebrand-50 border border-slate-200/80 flex gap-4">
+            <div class="w-10 h-10 rounded-xl bg-navy-900 text-amberbrand-500 font-display font-extrabold flex items-center justify-center shrink-0">2</div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-navy-900">Saneamiento y Lijado Profundo</h3>
+              <p class="text-sm text-slatebrand-600 mt-1">Abrimos grietas, aplicamos sellador fijador, enduimos imperfecciones y lijamos con equipo profesional para lograr paredes lisas al tacto.</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slatebrand-50 border border-slate-200/80 flex gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amberbrand-500 text-navy-900 font-display font-extrabold flex items-center justify-center shrink-0">3</div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-navy-900">Aplicación y Entrega Impecable</h3>
+              <p class="text-sm text-slatebrand-600 mt-1">Damos las manos necesarias con materiales de primera línea, respetando tiempos de secado y entregando el espacio limpio y listo para disfrutar.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ ELEGIR PLP (BLOQUE DE AUTORIDAD EN AZUL MARINO) -->
+  <section id="nosotros" class="py-16 sm:py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberbrand-500">Confianza y Compromiso</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl mt-1">
+          ¿Por qué los vecinos y comercios de La Plata eligen PLP?
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-amberbrand-500/20 text-amberbrand-500 flex items-center justify-center mb-4 font-bold text-lg">★</div>
+          <h3 class="font-display font-bold text-lg mb-2">Atención Padre e Hijo</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Trato directo con nosotros en cada etapa de la obra. Sin subcontratistas ni intermediarios.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-amberbrand-500/20 text-amberbrand-500 flex items-center justify-center mb-4 font-bold text-lg">10</div>
+          <h3 class="font-display font-bold text-lg mb-2">Años de Experiencia</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Una década resolviendo obras residenciales y comerciales en todo el partido de Gran La Plata.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-amberbrand-500/20 text-amberbrand-500 flex items-center justify-center mb-4 font-bold text-lg">$</div>
+          <h3 class="font-display font-bold text-lg mb-2">Presupuesto Transparente</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Visita y cotización sin cargo. Te detallamos los litros y materiales exactos para cuidar tu bolsillo.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10">
+          <div class="w-10 h-10 rounded-lg bg-amberbrand-500/20 text-amberbrand-500 flex items-center justify-center mb-4 font-bold text-lg">✓</div>
+          <h3 class="font-display font-bold text-lg mb-2">Garantía y Facturación</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Cumplimiento estricto de plazos acordados, limpieza diaria y respaldo para hogares y empresas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COTIZADOR INTERACTIVO DIRECTO A WHATSAPP O EMAIL -->
+  <section id="cotizador" class="py-16 sm:py-24 bg-slatebrand-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          
+          <!-- Panel Lateral de Contacto Directo -->
+          <div class="lg:col-span-5 bg-navy-900 text-white p-8 sm:p-10 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-amberbrand-500 text-navy-900 text-xs font-extrabold uppercase tracking-wider mb-4">
+                Respuesta Rápida
+              </span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
+                Pedí tu presupuesto sin cargo
+              </h2>
+              <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                Completá los datos básicos de tu proyecto y enviá la consulta en un clic directamente a nuestro WhatsApp o correo electrónico.
+              </p>
+
+              <div class="mt-8 space-y-4 text-sm">
+                <a href="https://wa.me/5492215614821" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition-colors">
+                  <span class="w-9 h-9 rounded-lg bg-whatsapp-500 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-xs text-slate-400">WhatsApp y Llamadas</p>
+                    <p class="font-bold text-white">+54 9 221 561-4821</p>
+                  </div>
+                </a>
+
+                <a href="mailto:pintoreslp2016@gmail.com" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition-colors">
+                  <span class="w-9 h-9 rounded-lg bg-amberbrand-500 text-navy-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-xs text-slate-400">Correo Electrónico</p>
+                    <p class="font-bold text-white break-all">pintoreslp2016@gmail.com</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Redes Sociales en el Panel -->
+            <div class="pt-8 mt-8 border-t border-white/10">
+              <p class="text-xs uppercase tracking-wider text-slate-400 font-bold mb-3">Seguinos y escribinos</p>
+              <div class="flex items-center gap-3">
+                <a href="https://www.instagram.com/pint.oreslp" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-white/10 hover:bg-amberbrand-500 hover:text-navy-900 text-center text-xs font-bold transition-colors">
+                  Instagram @pint.oreslp
+                </a>
+                <a href="https://www.facebook.com/share/18PAK76Spy/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-white/10 hover:bg-amberbrand-500 hover:text-navy-900 text-center text-xs font-bold transition-colors">
+                  Facebook PLP
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario Interactivo -->
+          <div class="lg:col-span-7 p-8 sm:p-10">
+            <form id="quote-form" class="space-y-5">
+              <div>
+                <label for="service-type" class="block text-sm font-bold text-navy-900 mb-1.5">1. ¿Qué trabajo necesitás realizar?</label>
+                <select id="service-type" class="w-full rounded-xl border border-slate-300 bg-slatebrand-50 px-4 py-3 text-sm font-medium text-navy-900 focus:border-navy-900 focus:bg-white focus:outline-none">
+                  <option value="Pintura Interior (Casa / Departamento)">Pintura Interior (Casa / Departamento)</option>
+                  <option value="Pintura Exterior / Frente / Impermeabilización">Pintura Exterior / Frente / Impermeabilización</option>
+                  <option value="Reparación de Paredes, Grietas o Humedad">Reparación de Paredes, Grietas o Humedad</option>
+                  <option value="Herrería, Rejas, Portones o Aberturas">Herrería, Rejas, Portones o Aberturas</option>
+                  <option value="Puesta a Punto de Local Comercial / Oficina">Puesta a Punto de Local Comercial / Oficina</option>
+                  <option value="Electricidad, Plomería o Parquización">Electricidad, Plomería o Parquización</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="property-type" class="block text-sm font-bold text-navy-900 mb-1.5">2. Tipo de propiedad</label>
+                  <select id="property-type" class="w-full rounded-xl border border-slate-300 bg-slatebrand-50 px-4 py-3 text-sm font-medium text-navy-900 focus:border-navy-900 focus:bg-white focus:outline-none">
+                    <option value="Casa">Casa</option>
+                    <option value="Departamento">Departamento</option>
+                    <option value="Local Comercial / Oficina">Local Comercial / Oficina</option>
+                    <option value="Consorcio / Edificio">Consorcio / Edificio</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="zone" class="block text-sm font-bold text-navy-900 mb-1.5">3. Zona en Gran La Plata</label>
+                  <select id="zone" class="w-full rounded-xl border border-slate-300 bg-slatebrand-50 px-4 py-3 text-sm font-medium text-navy-900 focus:border-navy-900 focus:bg-white focus:outline-none">
+                    <option value="La Plata (Casco Urbano)">La Plata (Casco Urbano)</option>
+                    <option value="City Bell / Gonnet / Villa Elisa">City Bell / Gonnet / Villa Elisa</option>
+                    <option value="Tolosa / Ringuelet">Tolosa / Ringuelet</option>
+                    <option value="Villa Elvira / Altos de San Lorenzo / Los Hornos">Villa Elvira / San Lorenzo / Los Hornos</option>
+                    <option value="Berisso">Berisso</option>
+                    <option value="Ensenada">Ensenada</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="details" class="block text-sm font-bold text-navy-900 mb-1.5">4. Breve detalle o medidas aproximadas (opcional)</label>
+                <textarea id="details" rows="3" placeholder="Ej: Living comedor y 2 habitaciones, o frente con rejas de 8 metros..." class="w-full rounded-xl border border-slate-300 bg-slatebrand-50 px-4 py-3 text-sm text-navy-900 placeholder-slate-400 focus:border-navy-900 focus:bg-white focus:outline-none"></textarea>
+              </div>
+
+              <!-- Botones de Envío Inmediato -->
+              <div class="pt-2 space-y-3">
+                <button type="button" id="send-whatsapp-btn" class="w-full flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-bold text-base shadow-lg shadow-whatsapp-500/20 transition-all">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                  <span>Enviar Consulta por WhatsApp</span>
+                </button>
+
+                <button type="button" id="send-email-btn" class="w-full flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-bold text-sm transition-colors">
+                  <svg class="w-4 h-4 fill-none stroke-current" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                  <span>Enviar por Correo Electrónico</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER COMPLETO -->
+  <footer class="bg-navy-900 text-slate-300 border-t border-white/10 pt-14 pb-24 sm:pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        
+        <!-- Marca -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <span class="font-display font-extrabold text-2xl text-white">PLP</span>
+            <span class="text-xs font-bold uppercase px-2 py-0.5 rounded bg-amberbrand-500 text-navy-900">Pintores La Plata</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            <strong>Tu hogar, nuestro trabajo.</strong> Soluciones integrales de pintura, reparación de superficies, herrería y mantenimiento en todo el partido de Gran La Plata.
+          </p>
+          <p class="text-xs text-amberbrand-500 font-semibold">
+            Alianza estratégica en cartelería comercial: Punto Graf La Plata.
+          </p>
+        </div>
+
+        <!-- Enlaces Rápidos -->
+        <div>
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Navegación</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#inicio" class="hover:text-amberbrand-500 transition-colors">Inicio</a></li>
+            <li><a href="#servicios" class="hover:text-amberbrand-500 transition-colors">Servicios Integrales</a></li>
+            <li><a href="#calidad" class="hover:text-amberbrand-500 transition-colors">Antes y Después</a></li>
+            <li><a href="#nosotros" class="hover:text-amberbrand-500 transition-colors">Por Qué Elegirnos</a></li>
+            <li><a href="#cotizador" class="hover:text-amberbrand-500 transition-colors">Solicitar Presupuesto</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto y Redes Directas -->
+        <div>
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Contacto Directo</h3>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a href="https://wa.me/5492215614821" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-white hover:text-amberbrand-500 font-semibold transition-colors">
+                <span class="w-2 h-2 rounded-full bg-whatsapp-500"></span>
+                <span>WhatsApp: +54 9 221 561-4821</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/pint.oreslp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-amberbrand-500 transition-colors">
+                <span class="w-2 h-2 rounded-full bg-amberbrand-500"></span>
+                <span>Instagram: @pint.oreslp</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/share/18PAK76Spy/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-amberbrand-500 transition-colors">
+                <span class="w-2 h-2 rounded-full bg-amberbrand-500"></span>
+                <span>Facebook: Pintores LP Dispuestos</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:pintoreslp2016@gmail.com" class="inline-flex items-center gap-2 hover:text-amberbrand-500 transition-colors">
+                <span class="w-2 h-2 rounded-full bg-amberbrand-500"></span>
+                <span>Email: pintoreslp2016@gmail.com</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 PLP · Pintores La Plata. Todos los derechos reservados.</p>
+        <p>La Plata · Berisso · Ensenada · Buenos Aires, Argentina</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DOCK FLOTANTE PERMANENTE DE REDES Y CONTACTO DIRECTO (ESQUINA INFERIOR DERECHA) -->
+  <div class="fixed bottom-4 right-4 z-50 flex items-center gap-2 bg-navy-900/95 backdrop-blur-md p-2 rounded-2xl shadow-2xl border border-white/15" aria-label="Accesos directos de contacto">
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/pint.oreslp" target="_blank" rel="noopener noreferrer" title="Seguinos en Instagram (@pint.oreslp)" aria-label="Instagram" class="w-11 h-11 rounded-xl bg-white/10 hover:bg-amberbrand-500 text-white hover:text-navy-900 flex items-center justify-center transition-all">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/share/18PAK76Spy/" target="_blank" rel="noopener noreferrer" title="Visitá nuestro Facebook" aria-label="Facebook" class="w-11 h-11 rounded-xl bg-white/10 hover:bg-amberbrand-500 text-white hover:text-navy-900 flex items-center justify-center transition-all">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+    </a>
+
+    <!-- Email -->
+    <a href="mailto:pintoreslp2016@gmail.com" title="Escribinos por correo electrónico" aria-label="Email" class="w-11 h-11 rounded-xl bg-white/10 hover:bg-amberbrand-500 text-white hover:text-navy-900 flex items-center justify-center transition-all">
+      <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+    </a>
+
+    <!-- WhatsApp Destacado -->
+    <a href="https://wa.me/5492215614821?text=Hola%20PLP%20Pintores%20La%20Plata,%20quisiera%20pedir%20un%20presupuesto." target="_blank" rel="noopener noreferrer" title="Chatear por WhatsApp" aria-label="WhatsApp" class="h-11 px-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-bold text-sm flex items-center gap-2 shadow-lg transition-all">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- LÓGICA INTERACTIVA (MENÚ MÓVIL, FILTROS, COMPARADOR ANTES/DESPUÉS Y COTIZADOR) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Menú móvil
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // 2. Filtro de tarjetas de servicios
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const serviceCards = document.querySelectorAll('.service-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-navy-900', 'text-white');
+            b.classList.add('text-slatebrand-600');
+          });
+          btn.classList.add('bg-navy-900', 'text-white');
+          btn.classList.remove('text-slatebrand-600');
+
+          serviceCards.forEach(card => {
+            const categories = card.getAttribute('data-category') || '';
+            if (filter === 'todos' || categories.includes(filter)) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 3. Comparador Interactivo Antes / Después
+      const slider = document.getElementById('ba-slider');
+      const afterLayer = document.getElementById('ba-after-layer');
+      const handle = document.getElementById('ba-handle');
+
+      if (slider && afterLayer && handle) {
+        let isDragging = false;
+
+        const updatePosition = (clientX) => {
+          const rect = slider.getBoundingClientRect();
+          let x = clientX - rect.left;
+          x = Math.max(0, Math.min(x, rect.width));
+          const percent = (x / rect.width) * 100;
+          afterLayer.style.clipPath = `inset(0 0 0 ${percent}%)`;
+          handle.style.left = `${percent}%`;
+        };
+
+        slider.addEventListener('mousedown', (e) => {
+          isDragging = true;
+          updatePosition(e.clientX);
+        });
+        window.addEventListener('mouseup', () => { isDragging = false; });
+        window.addEventListener('mousemove', (e) => {
+          if (!isDragging) return;
+          updatePosition(e.clientX);
+        });
+
+        slider.addEventListener('touchstart', (e) => {
+          if (e.touches.length > 0) updatePosition(e.touches[0].clientX);
+        }, { passive: true });
+        slider.addEventListener('touchmove', (e) => {
+          if (e.touches.length > 0) updatePosition(e.touches[0].clientX);
+        }, { passive: true });
+      }
+
+      // 4. Cotizador directo a WhatsApp y Email
+      const whatsappBtn = document.getElementById('send-whatsapp-btn');
+      const emailBtn = document.getElementById('send-email-btn');
+
+      const buildMessage = () => {
+        const service = document.getElementById('service-type').value;
+        const property = document.getElementById('property-type').value;
+        const zone = document.getElementById('zone').value;
+        const details = document.getElementById('details').value.trim();
+
+        let msg = `Hola PLP (Pintores La Plata), quisiera solicitar un presupuesto sin cargo:\n\n`;
+        msg += `• Servicio: ${service}\n`;
+        msg += `• Propiedad: ${property}\n`;
+        msg += `• Zona: ${zone}\n`;
+        if (details) {
+          msg += `• Detalle: ${details}\n`;
+        }
+        msg += `\n¡Muchas gracias!`;
+        return msg;
+      };
+
+      if (whatsappBtn) {
+        whatsappBtn.addEventListener('click', () => {
+          const text = encodeURIComponent(buildMessage());
+          window.open(`https://wa.me/5492215614821?text=${text}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      if (emailBtn) {
+        emailBtn.addEventListener('click', () => {
+          const subject = encodeURIComponent('Solicitud de Presupuesto - PLP Pintores La Plata');
+          const body = encodeURIComponent(buildMessage());
+          window.location.href = `mailto:pintoreslp2016@gmail.com?subject=${subject}&body=${body}`;
+        });
+      }
+    });
+  </script>
+</body>
+</html>
